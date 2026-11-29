@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" SchemaVersion="133">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="Antoni" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>

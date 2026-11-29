@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" SchemaVersion="133" RootDocumentID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" ParentDocumentID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}">
+	<States>
+		<WorkUnit Name="Antoni" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" OwnerID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" PersistMode="Nested">
+			<ChildrenList>
+				<StateGroup Name="amb_state" ID="{AD8DC915-04C6-4CC6-8C6A-22527D06282B}">
+					<ChildrenList>
+						<State Name="None" ID="{3B8585D3-A35F-4B77-B708-13A5F6665E42}"/>
+						<State Name="victory" ID="{537B3F50-E4BD-472E-B8BF-F31C137BBDBF}"/>
+						<State Name="peaceful" ID="{4831962E-485F-486A-98A1-8CE1E8C74A86}"/>
+						<State Name="battle" ID="{9968CC08-3015-4BAF-ACB3-57D2F1FEEA50}"/>
+						<State Name="defeat" ID="{2AF090F2-43FC-4DF3-B182-5ED86D6C3D01}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>
