@@ -7,10 +7,12 @@
 					<ObjectInclusionList>
 						<ObjectRef Name="Play_bow_loose" ID="{38752C4E-0173-408E-AFBD-833A8167156F}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_bow_draw" ID="{7025F573-A17C-4183-8D93-4B4C8C119F09}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_arrow_woosh" ID="{B3EC7C50-3117-4315-A36F-623131224595}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_arrow_hit" ID="{26116CA3-FB19-432E-8B56-F337E53D8D73}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="play_amb" ID="{09FE96D4-4639-45E4-BB0D-61641B056DF5}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_bow_drop_inventory" ID="{1D4BEAE2-B397-460B-9C89-53209025034F}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_bow_drop_ground" ID="{7084FE13-EFF6-49C5-BF9D-E1A15D9FBDD8}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_bow_pickup" ID="{459B6DE0-9522-4830-A1E6-2AEFD67C4F17}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_bow_drop" ID="{8CC16472-3095-4A6F-8A75-3613DDE334F2}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
