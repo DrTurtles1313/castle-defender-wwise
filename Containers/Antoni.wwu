@@ -661,6 +661,9 @@
 								<Reference Name="OutputBus">
 									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{03FB29BC-10E5-46A1-8E17-6EB6C379B5A3}"/>
 								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="bow_drop_distance" ID="{CDE80A65-FCE2-45A6-97E7-F0AD2ADF42D3}" WorkUnitID="{90BD1754-271F-4D47-BE47-FE9B5BEC43FD}"/>
+								</Reference>
 							</ReferenceList>
 							<ChildrenList>
 								<RandomSequenceContainer Name="bow_drop_ground" ID="{9C3A0A90-242A-4AAF-8BD0-401EFB070598}" ShortID="242499969">
@@ -767,26 +770,27 @@
 										</Sound>
 									</ChildrenList>
 								</RandomSequenceContainer>
-								<Sound Name="bow_drop_gentle" ID="{199E558F-4985-44DF-97D4-76DA85CE182B}" ShortID="628993771">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{2BC20B07-1902-4A56-8C44-FEBA3FC1AEE4}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{03FB29BC-10E5-46A1-8E17-6EB6C379B5A3}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
 							</ChildrenList>
 							<GroupingInfo>
 								<GroupingBehaviorList>
 									<GroupingBehavior>
-										<ItemRef Name="bow_drop_gentle" ID="{199E558F-4985-44DF-97D4-76DA85CE182B}"/>
-									</GroupingBehavior>
-									<GroupingBehavior>
 										<ItemRef Name="bow_drop_ground" ID="{9C3A0A90-242A-4AAF-8BD0-401EFB070598}"/>
 									</GroupingBehavior>
 								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="long" ID="{6E18ED64-14C1-4F71-B25A-C27BCAA8BDAB}"/>
+										<ItemList>
+											<ItemRef Name="bow_drop_ground" ID="{9C3A0A90-242A-4AAF-8BD0-401EFB070598}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="short" ID="{2FE2E5C4-CED9-4AAF-A43F-9D35774AB6E2}"/>
+										<ItemList>
+											<ItemRef Name="bow_drop_ground" ID="{9C3A0A90-242A-4AAF-8BD0-401EFB070598}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
 							</GroupingInfo>
 						</SwitchContainer>
 					</ChildrenList>

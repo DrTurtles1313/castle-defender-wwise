@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{90BD1754-271F-4D47-BE47-FE9B5BEC43FD}" SchemaVersion="133">
+	<Switches>
+		<WorkUnit Name="Antoni" ID="{90BD1754-271F-4D47-BE47-FE9B5BEC43FD}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="bow_drop_distance" ID="{CDE80A65-FCE2-45A6-97E7-F0AD2ADF42D3}">
+					<ChildrenList>
+						<Switch Name="short" ID="{2FE2E5C4-CED9-4AAF-A43F-9D35774AB6E2}"/>
+						<Switch Name="long" ID="{6E18ED64-14C1-4F71-B25A-C27BCAA8BDAB}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

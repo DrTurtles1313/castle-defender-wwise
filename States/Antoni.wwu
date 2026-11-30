@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" SchemaVersion="133" RootDocumentID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" ParentDocumentID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}">
+<WwiseDocument Type="WorkUnit" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" SchemaVersion="133">
 	<States>
-		<WorkUnit Name="Antoni" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" OwnerID="{DE765856-16E4-4B20-B89F-9A1BA97617A5}" PersistMode="Nested">
+		<WorkUnit Name="Antoni" ID="{552A79CE-5EFF-4159-BCA8-8B47A1E38A03}" PersistMode="Standalone">
 			<ChildrenList>
 				<StateGroup Name="amb_state" ID="{AD8DC915-04C6-4CC6-8C6A-22527D06282B}">
 					<ChildrenList>
