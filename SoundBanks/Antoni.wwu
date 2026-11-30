@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{07BD96E5-1C95-4C53-8D57-AFE316679ACE}" SchemaVersion="133">
+	<SoundBanks>
+		<WorkUnit Name="Antoni" ID="{07BD96E5-1C95-4C53-8D57-AFE316679ACE}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="antoni_soundbank" ID="{3E2D0FDC-DD71-498F-A426-DA2D2D4A7B73}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_bow_loose" ID="{38752C4E-0173-408E-AFBD-833A8167156F}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_bow_draw" ID="{7025F573-A17C-4183-8D93-4B4C8C119F09}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_arrow_hit" ID="{26116CA3-FB19-432E-8B56-F337E53D8D73}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="play_amb" ID="{09FE96D4-4639-45E4-BB0D-61641B056DF5}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_bow_drop_inventory" ID="{1D4BEAE2-B397-460B-9C89-53209025034F}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_bow_drop_ground" ID="{7084FE13-EFF6-49C5-BF9D-E1A15D9FBDD8}" WorkUnitID="{40BE7DB6-CDA8-4668-A423-2FDFE15DF682}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>
